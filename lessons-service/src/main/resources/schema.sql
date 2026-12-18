@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS lessons (
+    id SERIAL PRIMARY KEY,
+    learner_id INTEGER NOT NULL,
+    subject TEXT NOT NULL,
+    tutor TEXT NOT NULL,
+    minutes INTEGER NOT NULL DEFAULT 0,
+    paid BOOLEAN NOT NULL DEFAULT FALSE
+);
