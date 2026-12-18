@@ -29,3 +29,8 @@ curl http://localhost:8080/api/notifications
 ## Документация
 Схемы C4 — docs/architecture.md, картинки — docs/*.png, конфликт — git-conflict.md.
 Образы: ali50099/tutoring-learners:1.0, ali50099/tutoring-lessons:1.0, ali50099/tutoring-notify:1.0
+
+## Портфолио
+- Паспорт проекта: portfolio/Pasport_proekta_Abdullaev.pdf
+- Презентация: portfolio/Prezentatsiya_Abdullaev.pdf
+- Отчёт со скриншотами: portfolio/Otchet_Abdullaev.pdf
